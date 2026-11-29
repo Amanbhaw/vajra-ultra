@@ -1,0 +1,9 @@
+{
+  "actorSpecification": 1,
+  "name": "vajra-ultra-rag-crawler",
+  "title": "Vajra-Ultra RAG Crawler (ultra-low-RAM HTML->clean text)",
+  "version": "0.1",
+  "input": "./input_schema.json",
+  "dockerfile": "../Dockerfile",
+  "storages": { "dataset": { "actorSpecification": 1, "views": {} } }
+}

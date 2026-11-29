@@ -1,0 +1,12 @@
+{
+  "title": "vajra-ultra-rag-crawler input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "startUrls": { "title": "Start URLs", "type": "array", "description": "Static/server-rendered page URLs to extract", "editor": "requestListSources" },
+    "maxPages": { "title": "Max pages", "type": "integer", "default": 100, "minimum": 1 },
+    "deduplicateBoilerplate": { "title": "Deduplicate repeated boilerplate lines", "type": "boolean", "default": true },
+    "outputFormat": { "title": "Output format", "type": "string", "enum": ["markdown", "json"], "default": "markdown" }
+  },
+  "required": ["startUrls"]
+}
