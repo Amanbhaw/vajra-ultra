@@ -1,8 +1,10 @@
 {
   "actorSpecification": 1,
   "name": "vajra-ultra-rag-crawler",
-  "title": "Vajra-Ultra RAG Crawler (ultra-low-RAM HTML->clean text)",
+  "title": "Vajra-Ultra RAG Crawler — ultra-low-RAM HTML to clean text",
+  "description": "Fetch static and server-rendered web pages and extract clean, RAG-ready text (Markdown or JSON) using a zero-dependency streaming C core. Measured at ~59x faster and ~27x less RAM than trafilatura at matching token count. You pay only per page successfully extracted. Honest scope: static/accessible HTML; JS-heavy SPAs and Cloudflare-challenged pages need a browser/proxy layer (not included).",
   "version": "0.1",
+  "categories": ["AI", "DEVELOPER_TOOLS"],
   "input": "./input_schema.json",
   "dockerfile": "../Dockerfile",
   "storages": { "dataset": { "actorSpecification": 1, "views": {} } }

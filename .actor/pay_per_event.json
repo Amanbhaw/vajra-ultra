@@ -1,0 +1,7 @@
+{
+  "page_extracted": {
+    "eventTitle": "Page extracted",
+    "eventDescription": "Charged once for each page that is successfully fetched and cleaned into RAG-ready text (Markdown or JSON). Failed or empty pages are not charged.",
+    "eventPriceUsd": 0.003
+  }
+}
