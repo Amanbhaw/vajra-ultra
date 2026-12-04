@@ -109,4 +109,4 @@ benchmark on your own pages to confirm. Compile the core: `gcc -O3 c_core/vajra_
 
 ---
 
-MIT licensed. Issues and benchmark reports welcome.
+Dual-licensed: AGPL-3.0 (free, open source) OR a commercial license for closed/proprietary/SaaS use. See LICENSE. Commercial: https://github.com/Amanbhaw · https://fiverr.com/amanbhawsar198
